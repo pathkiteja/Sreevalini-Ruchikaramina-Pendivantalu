@@ -1,13 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  turbopack: {
-    rules: {
-      '*.svg': {
-        loaders: ['@svgr/webpack'],
-        as: '*.js',
-      },
-    },
-  },
   images: {
     remotePatterns: [
       {
@@ -24,9 +16,9 @@ const nextConfig = {
       },
     ],
   },
-  output: 'standalone',
+  // Remove experimental CSS optimization that's causing issues
   experimental: {
-    optimizeCss: true,
+    // Remove optimizeCss to avoid critters module error
   },
 }
 
