@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-sans antialiased bg-neutral-50;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-primary-500 hover:bg-primary-600 text-white font-medium rounded-xl transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:translate-y-0;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-transparent hover:bg-primary-50 text-primary-600 hover:text-primary-700 font-medium border border-primary-300 hover:border-primary-400 rounded-xl transition-all duration-200;
+  }
+  
+  .btn-primary-sm {
+    @apply inline-flex items-center justify-center px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white font-medium text-sm rounded-lg transition-all duration-200 shadow-sm hover:shadow-md;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl shadow-lg border border-neutral-200 hover:shadow-xl transition-all duration-300;
+  }
+  
+  .card-product {
+    @apply card transform hover:scale-105 cursor-pointer;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-neutral-200 rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all duration-200 bg-white;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Enhanced logo shadow effects */
+  .logo-blur-shadow {
+    filter: drop-shadow(0 10px 20px rgba(217, 119, 6, 0.3)) drop-shadow(0 4px 10px rgba(217, 119, 6, 0.2));
+  }
+  
+  .logo-glow {
+    box-shadow: 
+      0 0 20px rgba(217, 119, 6, 0.4),
+      0 0 40px rgba(217, 119, 6, 0.2),
+      0 0 60px rgba(217, 119, 6, 0.1),
+      inset 0 0 20px rgba(255, 255, 255, 0.1);
+  }
+
+  .section-padding {
+    @apply py-16 lg:py-24;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-500 to-primary-700 bg-clip-text text-transparent;
+  }
+  
+  .hero-bg {
+    background: linear-gradient(135deg, #fef7ed 0%, #fdebd0 50%, #fbd4a1 100%);
+  }
+  
+  .golden-gradient {
+    background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  }
+  
+  .telugu-text {
+    @apply font-telugu;
+  }
+  
+  .floating-element {
+    @apply animate-float;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
